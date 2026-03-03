@@ -1,0 +1,16 @@
+# Ignore archives
+*.zip
+*.rar
+
+# Ignore videos
+*.mp4
+*.mov
+
+# Ignore IDE / OS files
+*.DS_Store
+*.idea/
+*.vscode/
+
+# Ignore large folders
+/LargeAssets/
+
