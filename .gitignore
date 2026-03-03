@@ -1,25 +1,3 @@
-# Visual Studio / .NET
-bin/
-obj/
-*.user
-*.suo
-*.pdb
-*.cache
-*.vs/
-*.log
-
-# Rider / JetBrains
-.idea/
-*.sln.iml
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Puppeteer / Chromium
-.local-chromium/
-selenium-manager/
-
 bin/
 obj/
 .DS_Store
