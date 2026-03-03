@@ -1,20 +1,22 @@
-# Ignore build outputs
-/bin/
-/obj/
-
-# Ignore user-specific files
+# Visual Studio / .NET
+bin/
+obj/
 *.user
 *.suo
-*.DS_Store
+*.pdb
+*.cache
+*.vs/
+*.log
 
-# Ignore IDE / editor files
-*.idea/
-*.vscode/
+# Rider / JetBrains
+.idea/
+*.sln.iml
 
-# Ignore NuGet packages
-*.nupkg
-packages/
+# OS
+.DS_Store
+Thumbs.db
 
-# Ignore test data or large folders
-TestData/
+# Puppeteer / Chromium
+.local-chromium/
+selenium-manager/
 
