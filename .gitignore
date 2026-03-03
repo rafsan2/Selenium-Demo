@@ -1,16 +1,20 @@
-# Ignore archives
-*.zip
-*.rar
+# Ignore build outputs
+/bin/
+/obj/
 
-# Ignore videos
-*.mp4
-*.mov
-
-# Ignore IDE / OS files
+# Ignore user-specific files
+*.user
+*.suo
 *.DS_Store
+
+# Ignore IDE / editor files
 *.idea/
 *.vscode/
 
-# Ignore large folders
-/LargeAssets/
+# Ignore NuGet packages
+*.nupkg
+packages/
+
+# Ignore test data or large folders
+TestData/
 
