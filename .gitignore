@@ -20,3 +20,7 @@ Thumbs.db
 .local-chromium/
 selenium-manager/
 
+bin/
+obj/
+.DS_Store
+.local-chromium/
